@@ -1,0 +1,16 @@
+{
+  "scripts": {
+    "test": "cucumber-js features/",
+    "test:html": "cucumber-js src/ --format html:cucumber-report.html"
+  },
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "chai": "^6.0.1"
+  }
+}
